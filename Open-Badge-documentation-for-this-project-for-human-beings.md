@@ -1,23 +1,23 @@
 assertion : 
 
-  id : URI id of the assertion. "ASSERTION'S URI"
+-id : URI id of the assertion. "ASSERTION'S URI"
 
-  recipient:
+-recipient:
 
-    identity : email of the recipient. "RECIPIENT'S EMAIL"
+-identity : email of the recipient. "RECIPIENT'S EMAIL"
 
-  badge:
+-badge:
 
-    id : ID of the badge. Can be different depend on the company using it. "BADGE'S ID"
+--id : ID of the badge. Can be different depend on the company using it. "BADGE'S ID"
 
-    name : URI of the skill (for the moment). "SKILL NAME"
+--name : URI of the skill (for the moment). "SKILL NAME"
 
-    description : URI of the skill (for the moment). "SKILL DESCRIPTION"
+--description : URI of the skill (for the moment). "SKILL DESCRIPTION"
 
-    criteria:
+--criteria:
 
-      narrative : how did they get that badge? Is a string.
+--narrative : how did they get that badge? Is a string.
 
-    issuer:
+--issuer:
 
-      id : ID of the issuer. should be an IRI. Is a string.
+---id : ID of the issuer. should be an IRI. Is a string.
